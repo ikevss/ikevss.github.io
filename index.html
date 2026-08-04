@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ikevss — 项目官网网络</title>
+<meta name="description" content="ikevss 发布的所有项目官网索引：设计、AI 智能体、效率工具。各官网互相串联，扫码加入飞书交流群。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%2316a085'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f7f8fa; --surface:#ffffff; --border:#e4e7ec;
+  --accent:#16a085; --accent-bg:#f0fdf8;
+  --text:#1a1d2e; --dim:#6b7280; --muted:#9ca3af;
+  --font:"SF Pro Display","PingFang SC","Microsoft YaHei",-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.7;
+  background-image:radial-gradient(rgba(22,160,133,.06) 1px,transparent 1px);background-size:24px 24px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{padding:28px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.1rem}
+.brand svg{width:26px;height:26px}
+.brand small{font-weight:500;color:var(--dim);font-size:.85rem}
+.hero{padding:64px 0 48px;text-align:left}
+.hero .label{font-size:.8rem;letter-spacing:.06em;color:var(--accent);font-weight:600;margin-bottom:12px}
+.hero h1{font-size:2.2rem;font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+.hero p{font-size:1rem;color:var(--dim);max-width:560px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding-bottom:8px}
+.card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px 24px;text-decoration:none;transition:transform .25s cubic-bezier(.34,1.56,.64,1),border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 8px 24px rgba(0,0,0,.07)}
+.card b{display:block;font-size:1.05rem;font-weight:700;margin-bottom:6px}
+.card span{display:block;font-size:.88rem;color:var(--dim)}
+.card i{display:inline-block;font-style:normal;font-size:.8rem;color:var(--accent);margin-top:12px}
+.qr{margin:48px 0;display:flex;align-items:center;gap:24px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:28px 32px}
+.qr img{width:148px;height:148px;border-radius:10px;border:1px solid var(--border);background:#fff;flex-shrink:0}
+.qr b{display:block;font-size:1.1rem;margin-bottom:6px}
+.qr p{font-size:.9rem;color:var(--dim)}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.82rem}
+@media(max-width:640px){.hero{padding:40px 0 32px}.hero h1{font-size:1.7rem}.qr{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="wrap brand">
+  <svg viewBox="0 0 24 24" fill="none" stroke="#16a085" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20"/><path d="M12 21 8 9l4-6 4 6z"/></svg>
+  ikevss <small>项目官网网络</small>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="label">Resources · 资源</div>
+    <h1>我做的所有项目，都在这里</h1>
+    <p>每个官网都互相串联——从任何一个站都能跳到其他站。用着有问题，扫下面的二维码进群聊。</p>
+  </section>
+
+  <section class="grid" aria-label="项目官网列表">
+    <a class="card" href="https://ikevss.github.io/design-skillhub/"><b>Design SkillHub</b><span>说中文，让 AI 做设计。88 个设计技能，从审美评审到动效交付。</span><i>访问官网 →</i></a>
+    <a class="card" href="https://ikevss.github.io/ai-agent-assets/"><b>AI Agent 部署资产手册</b><span>AI 智能体环境一次部署到位的配置资产与手册。</span><i>访问官网 →</i></a>
+    <a class="card" href="https://ikevss.github.io/ai-pm-handbook/"><b>产品经理 AI Coding 手册</b><span>从传统 PM 到 AI 原生 PM 的转型指南。</span><i>访问官网 →</i></a>
+    <a class="card" href="https://ikevss.github.io/ikevss-tencentmeeting/"><b>腾讯会议 · 邀约洞察</b><span>从建会到复盘，一个对话框走完全程。</span><i>访问官网 →</i></a>
+    <a class="card" href="https://ikevss.github.io/ikevss-c-cleaner/"><b>C 盘清理</b><span>把 C 盘的呼吸空间还给你。</span><i>访问官网 →</i></a>
+    <a class="card" href="https://ikevss.github.io/zh-friendly/"><b>Agent 技能中文化</b><span>英文技能名，一眼看懂。</span><i>访问官网 →</i></a>
+  </section>
+
+  <section class="qr" aria-label="飞书交流群">
+    <img src="feishu-qr.png" alt="飞书交流群二维码">
+    <div><b>飞书交流群</b><p>扫码加入飞书交流群，聊聊 AI 工具、分享使用经验。<br>有问题群里问，回复比邮件快。</p></div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 ikevss · 由 GitHub Pages 提供支持</div></footer>
+</body>
+</html>
